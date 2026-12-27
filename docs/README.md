@@ -1,21 +1,20 @@
-# Documentación y entregables
+# Documentación técnica
 
-## Entregable
+## Informe técnico
 
-El único entregable del proyecto es el documento académico en PDF.
-
-| Ruta | Contenido |
-| --- | --- |
-| `entregables/OmniSafety_AI_Documento_APA.pdf` | Documento académico APA 7.ª edición, listo para entrega |
-
-## Material de apoyo
-
-Estos directorios complementan al documento, pero no forman parte del entregable.
+El informe técnico completo del proyecto está disponible en PDF.
 
 | Ruta | Contenido |
 | --- | --- |
-| `figuras/` | Once ilustraciones generadas a 150 ppp |
-| `respaldos/` | Versiones anteriores conservadas como referencia |
+| `entregables/OmniSafety_AI_Documento_APA.pdf` | Informe técnico completo: arquitectura, metodología, resultados y validación |
+
+## Activos visuales
+
+| Ruta | Contenido |
+| --- | --- |
+| `figuras/fig02_arquitectura_4_capas.png` | Arquitectura de referencia en cuatro capas |
+| `figuras/fig10_dashboard_streamlit.png` | Tablero operativo de monitoreo en Streamlit |
+| `figuras/` | Ilustraciones adicionales generadas a 150 ppp |
 
 ## Regenerar las ilustraciones
 
@@ -23,11 +22,8 @@ Estos directorios complementan al documento, pero no forman parte del entregable
 python tools/generate_figures.py
 ```
 
-El documento contiene 24 tablas, 11 ilustraciones, referencias en formato APA 7.ª edición y cuatro apéndices orientados a la reproducibilidad.
-
 ## Notas
 
 - El PDF es el artefacto final y no se regenera desde el repositorio.
-- Para generar una versión editable en Word existe la herramienta opcional `tools/build_docx.py`, que requiere el archivo fuente `entregables/OmniSafety_AI_Documento_APA.txt`. Ese `.txt` no se distribuye en el repositorio; se conserva en `respaldos/`.
-- El `.docx` se regenera por completo en cada ejecución: no hagas ediciones manuales sobre él, ya que se perderían.
-- Al abrir el `.docx` en Word, pulsa `F9` sobre el índice para actualizar la tabla de contenido.
+- Las figuras de arquitectura y dashboard están versionadas para la portada del repositorio.
+- Para generar una versión editable en Word existe la herramienta opcional `tools/build_docx.py`, que requiere el archivo fuente `entregables/OmniSafety_AI_Documento_APA.txt`. Ese `.txt` se conserva en `respaldos/`.

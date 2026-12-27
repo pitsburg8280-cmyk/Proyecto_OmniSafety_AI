@@ -41,6 +41,8 @@ data/models/*
 # Entregables generados
 docs/entregables/*.docx
 docs/figuras/*.png
+!docs/figuras/fig02_arquitectura_4_capas.png
+!docs/figuras/fig10_dashboard_streamlit.png
 
 # Variables de entorno y secretos
 .env
