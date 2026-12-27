@@ -13,6 +13,7 @@ El informe técnico completo del proyecto está disponible en PDF.
 | Ruta | Contenido |
 | --- | --- |
 | `figuras/fig02_arquitectura_4_capas.png` | Arquitectura de referencia en cuatro capas |
+| `figuras/fig04_latencia_tensorrt.png` | Latencia y throughput por configuración de inferencia (TensorRT) |
 | `figuras/fig10_dashboard_streamlit.png` | Tablero operativo de monitoreo en Streamlit |
 | `figuras/` | Ilustraciones adicionales generadas a 150 ppp |
 
